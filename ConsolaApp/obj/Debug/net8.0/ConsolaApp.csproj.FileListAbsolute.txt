@@ -1,0 +1,15 @@
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\bin\Debug\net8.0\ConsolaApp.exe
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\bin\Debug\net8.0\ConsolaApp.deps.json
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\bin\Debug\net8.0\ConsolaApp.runtimeconfig.json
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\bin\Debug\net8.0\ConsolaApp.dll
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\bin\Debug\net8.0\ConsolaApp.pdb
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.AssemblyInfoInputs.cache
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.AssemblyInfo.cs
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.csproj.CoreCompileInputs.cache
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.sourcelink.json
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.dll
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\refint\ConsolaApp.dll
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.pdb
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ConsolaApp.genruntimeconfig.cache
+C:\Users\salak301\Carlos_Fajardo_SalonesDeBaile1\ConsolaApp\obj\Debug\net8.0\ref\ConsolaApp.dll
